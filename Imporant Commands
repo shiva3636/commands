@@ -1,0 +1,9 @@
+# Set your Git username globally (applies to all repos)
+git config --global user.name "Your Name"
+
+# Set your Git email globally (applies to all repos)
+git config --global user.email "your-email@example.com"
+
+# Update the remote URL to use Azure DevOps PAT (Personal Access Token)
+# NOTE: This is repo-specific and required only once per repository
+git remote set-url origin https://TOKEN@dev.azure.com/eptac/Hubspot%20LMS/_git/LMS-Frontend
